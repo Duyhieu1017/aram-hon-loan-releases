@@ -1,11 +1,11 @@
 {
-  "version": "0.5.8",
-  "url": "https://github.com/Duyhieu1017/aram-hon-loan-releases/releases/download/mac-v0.5.8/ARAM-Hon-Loan-0.5.8-mac.zip",
-  "dmg": "https://github.com/Duyhieu1017/aram-hon-loan-releases/releases/download/mac-v0.5.8/ARAM-Hon-Loan-0.5.8-mac.dmg",
-  "sha256": "288074bb941968bba281b7f26385927a1199fdc9cd62573008a312b5d09295f7",
-  "size": 57682492,
-  "dmgSize": 57761807,
-  "notes": "- Điều khiển từ điện thoại có phòng: chấp nhận lời mời, vào phòng mở của bạn bè, mời bạn bè hoặc mời bằng Riot ID, nhường chủ phòng, mời ra khỏi phòng, mở hoặc đóng phòng, chat trong phòng, voice tổ đội.\n- Màn Điều khiển trên Mac cũng có đủ các việc trên.\n- Nói vào voice League bằng micro điện thoại: cần BlackHole 2ch trên Mac; app tự chuyển micro của League sang BlackHole khi bạn bật trên điện thoại và trả lại micro cũ khi tắt.\nMới: mời, kick, voice nhiều người và micro điện thoại chưa thử với người chơi thật.",
-  "date": "2026-11-28T09:55:45.565Z",
+  "version": "0.5.9",
+  "url": "https://github.com/Duyhieu1017/aram-hon-loan-releases/releases/download/mac-v0.5.9/ARAM-Hon-Loan-0.5.9-mac.zip",
+  "dmg": "https://github.com/Duyhieu1017/aram-hon-loan-releases/releases/download/mac-v0.5.9/ARAM-Hon-Loan-0.5.9-mac.dmg",
+  "sha256": "cab4c531a4e923d020b1d9ed5169b4fb4d920c98bc2415f8ad933cbe5d83a48e",
+  "size": 57593190,
+  "dmgSize": 57702220,
+  "notes": "- Chọn được thư mục lưu video trong Cài đặt → Ghi trận; video đã có được chuyển sang cùng.\n- Micro điện thoại: ghi mức âm vào nhật ký và cảnh báo khi đầu ra âm thanh của Mac là thiết bị ảo.",
+  "date": "2026-12-12T17:08:31.519Z",
   "minimumSystemVersion": "15.0"
 }
